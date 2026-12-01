@@ -49,5 +49,6 @@ I build and operate production-grade distributed systems across AI/ML platforms,
 - LinkedIn: [linkedin.com/in/harshit-db](https://linkedin.com/in/harshit-db/)
 - GitHub: [github.com/HarshitDubey007](https://github.com/HarshitDubey007)
 - Email: [harshitdubey1996@gmail.com](mailto:harshitdubey1996@gmail.com)
+- Sample Work: [harshitdubey1996@gmail.com](https://nirio.in/)
 
 I am especially interested in AI infrastructure, backend architecture, platform reliability, and engineering leadership.
